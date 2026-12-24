@@ -14,7 +14,7 @@ class Disponibilite extends Model
         'user_id'
     ];
 
-    // ✅ Relation : une disponibilité appartient à un étudiant
+    //  Relation : une disponibilité appartient à un étudiant
     public function user()
     {
         return $this->belongsTo(User::class);

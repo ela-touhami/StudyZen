@@ -9,7 +9,7 @@ class Matiere extends Model
 {
     use HasFactory;
 
-    // ✅ Colonnes autorisées à être remplies
+    //  Colonnes autorisées à être remplies
     protected $fillable = [
         'nom',
         'difficulte',
@@ -19,19 +19,19 @@ class Matiere extends Model
         'user_id'
     ];
 
-    // ✅ Relation : une matière appartient à un étudiant
+    //  Relation : une matière appartient à un étudiant
     public function user()
     {
         return $this->belongsTo(User::class);
     }
 
-    // ✅ Relation : une matière a plusieurs examens
+    //  Relation : une matière a plusieurs examens
     public function examens()
     {
         return $this->hasMany(Examen::class);
     }
 
-    // ✅ Relation : une matière a plusieurs plannings
+    //  Relation : une matière a plusieurs plannings
     public function plannings()
     {
         return $this->hasMany(Planning::class);

@@ -10,7 +10,7 @@ class UserSeeder extends Seeder
 {
     public function run(): void
     {
-        // ✅ Créer un compte Admin
+        //  Créer un compte Admin
         User::create([
             'name'     => 'Admin StudyZen',
             'email'    => 'admin@studyzen.com',
@@ -18,7 +18,7 @@ class UserSeeder extends Seeder
             'role'     => 'admin'
         ]);
 
-        // ✅ Créer des comptes Étudiants
+        //  Créer des comptes Étudiants
         User::create([
             'name'     => 'Ahmed Ben Ali',
             'email'    => 'ahmed@studyzen.com',

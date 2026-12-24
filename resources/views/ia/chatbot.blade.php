@@ -263,7 +263,7 @@
         }
     }
 
-    // ✅ Ajouter un message dans le chat
+    // Ajouter un message dans le chat
     function addMessage(text, type) {
         const container = document.getElementById('chatContainer');
         const time = new Date().toLocaleTimeString('en-US', {
@@ -299,7 +299,7 @@
         container.scrollTop = container.scrollHeight;
     }
 
-    // ✅ Afficher/Cacher l'indicateur de frappe
+    // Afficher/Cacher l'indicateur de frappe
     function showTyping() {
         document.getElementById('typingIndicator').style.display = 'flex';
         document.getElementById('chatContainer').scrollTop =

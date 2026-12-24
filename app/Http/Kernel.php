@@ -48,7 +48,7 @@ class Kernel extends HttpKernel
         'signed' => \App\Http\Middleware\ValidateSignature::class,
         'throttle' => \Illuminate\Routing\Middleware\ThrottleRequests::class,
         'verified' => \Illuminate\Auth\Middleware\EnsureEmailIsVerified::class,
-        // ✅ Notre middleware Admin
+        //  Notre middleware Admin
         // Vérifie que l'utilisateur est Admin
         // Sinon → redirigé vers /dashboard
         'admin' => \App\Http\Middleware\AdminMiddleware::class,

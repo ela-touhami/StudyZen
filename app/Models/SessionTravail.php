@@ -17,13 +17,13 @@ class SessionTravail extends Model
         'user_id'
     ];
 
-    // ✅ Relation : une session appartient à une matière
+    //  Relation : une session appartient à une matière
     public function matiere()
     {
         return $this->belongsTo(Matiere::class);
     }
 
-    // ✅ Relation : une session appartient à un étudiant
+    //  Relation : une session appartient à un étudiant
     public function user()
     {
         return $this->belongsTo(User::class);

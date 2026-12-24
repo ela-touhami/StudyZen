@@ -18,13 +18,13 @@ class Planning extends Model
         'user_id'
     ];
 
-    // ✅ Relation : un planning appartient à une matière
+    //  Relation : un planning appartient à une matière
     public function matiere()
     {
         return $this->belongsTo(Matiere::class);
     }
 
-    // ✅ Relation : un planning appartient à un étudiant
+    //  Relation : un planning appartient à un étudiant
     public function user()
     {
         return $this->belongsTo(User::class);

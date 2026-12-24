@@ -8,7 +8,7 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        // ✅ Ordre important !
+        //  Ordre important !
         // Users d'abord → ensuite Matières → ensuite Examens
         $this->call([
             UserSeeder::class,

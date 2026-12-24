@@ -9,7 +9,7 @@ class MatiereSeeder extends Seeder
 {
     public function run(): void
     {
-        // ✅ Matières pour Ahmed (user_id = 2)
+        //  Matières pour Ahmed (user_id = 2)
         Matiere::create([
             'nom'                => 'Java Programming',
             'difficulte'         => 5,

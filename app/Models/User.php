@@ -28,19 +28,19 @@ class User extends Authenticatable
         'password' => 'hashed',
     ];
 
-    // ✅ Vérifie si l'utilisateur est admin
+    //  Vérifie si l'utilisateur est admin
     public function isAdmin()
     {
         return $this->role === 'admin';
     }
 
-    // ✅ Vérifie si l'utilisateur est étudiant
+    //  Vérifie si l'utilisateur est étudiant
     public function isEtudiant()
     {
         return $this->role === 'etudiant';
     }
 
-    // ✅ Relations
+    //  Relations
     public function matieres()
     {
         return $this->hasMany(Matiere::class);

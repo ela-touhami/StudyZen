@@ -18,7 +18,7 @@ class IAController extends Controller
     }
 
   
-    // 💬 CHATBOT — Page principale
+    //  CHATBOT — Page principale
    
     public function chatbot()
     {
@@ -26,7 +26,7 @@ class IAController extends Controller
     }
 
   
-    // 💬 CHATBOT — Envoyer un message
+    //  CHATBOT — Envoyer un message
     
     public function envoyerMessage(Request $request)
     {
@@ -131,7 +131,7 @@ class IAController extends Controller
     }
 
     
-    // 🔧 MÉTHODE PRIVÉE — Appel Gemini
+    //  MÉTHODE PRIVÉE — Appel Gemini
     
     private function callGemini($prompt)
     {

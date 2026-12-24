@@ -16,24 +16,24 @@ class Examen extends Model
         'user_id'
     ];
 
-    // ✅ Cast la date automatiquement
+    //  Cast la date automatiquement
     protected $casts = [
         'date_examen' => 'date',
     ];
 
-    // ✅ Relation : un examen appartient à une matière
+    //  Relation : un examen appartient à une matière
     public function matiere()
     {
         return $this->belongsTo(Matiere::class);
     }
 
-    // ✅ Relation : un examen appartient à un étudiant
+    //  Relation : un examen appartient à un étudiant
     public function user()
     {
         return $this->belongsTo(User::class);
     }
 
-    // ✅ Calcule les jours restants automatiquement
+    //  Calcule les jours restants automatiquement
     public function getJoursRestantsAttribute()
     {
         return now()->diffInDays($this->date_examen, false);
