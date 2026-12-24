@@ -141,14 +141,14 @@ php artisan migrate
 php artisan db:seed
 ```
 
-This creates the following demo accounts, all with password `password`:
+This creates the following demo accounts:
 
-| Role | Email |
-|---|---|
-| Admin | admin@studyzen.com |
-| Student | ahmed@studyzen.com |
-| Student | sarra@studyzen.com |
-| Student | mohamed@studyzen.com |
+| Role | Email | Password |
+|---|---|---|
+| Admin | admin@studyzen.com | `admin123` |
+| Student | ahmed@studyzen.com | `password` |
+| Student | sarra@studyzen.com | `password` |
+| Student | mohamed@studyzen.com | `password` |
 
 ---
 
