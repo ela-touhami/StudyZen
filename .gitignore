@@ -6,6 +6,8 @@
 /storage/*.key
 /vendor
 .env
+.env.*
+!.env.example
 .env.backup
 .env.production
 .phpunit.result.cache
@@ -19,8 +21,5 @@ yarn-error.log
 /.vscode
 /storage/logs/*.log
 /bootstrap/cache/*.php
-.env.*
-!.env.example
-
 .DS_Store
 Thumbs.db
